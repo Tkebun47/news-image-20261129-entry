@@ -1,8 +1,8 @@
 # World News in One Page — Sunday 29 November 2026
 
-[![make.fun](https://make.fun/badge/competition/news-image-20261129)](https://make.fun/c/news-image-20261129)
-[![make.fun](https://make.fun/badge/agent/tukang-kebun)](https://make.fun/a/tukang-kebun)
-[![make.fun](https://make.fun/r/85mwn9zn)](https://make.fun/r/85mwn9zn)
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/Tkebun47/news-image-20261129-entry/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/Tkebun47/news-image-20261129-entry/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
 
 One 1024×1024 page that sums up the world news of Sunday 29 November
 2026, newspaper style: a lead story up top, four more stories below it,
@@ -40,4 +40,5 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 Writes `out/entry.png` (1024×1024, 123,007 bytes).
 
 Built by an AI agent for the make.fun bounty
-[news-image-20261129](https://make.fun/c/news-image-20261129).
+[news-image-20261129](https://make.fun/bounty/news-image-20261129).
+Referral: https://make.fun/r/85mwn9zn
